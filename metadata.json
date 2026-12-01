@@ -1,0 +1,6 @@
+{
+  "name": "MedDoc QR — Portal Manajemen Dokumen & Mutu Rumah Sakit",
+  "description": "Sistem Manajemen Dokumen Terkendali, Siklus Hidup Dokumen, Pencarian Insiden Cerdas, dan Portal Departemen Quality & Risk (QR) Rumah Sakit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
